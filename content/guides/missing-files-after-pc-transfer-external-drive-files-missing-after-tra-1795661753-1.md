@@ -25,16 +25,12 @@ Open the external drive and the source folder side by side. Check the item count
 
 Look for folders with the same name but a suffix, or files ending in .tmp or .partial. These indicate the copy was cut off. Also confirm the drive has free space at least equal to the source size; a full drive silently stops mid-transfer.
 
-## Run a verification test
+## Build a verification manifest
 
-Pick three known files from the source, note their exact sizes, and search for them on the drive. If any are missing or truncated, treat the whole copy as unreliable. This is the controlled diagnosis you were missing, and it explains why you are seeing **external drive files missing after transfer**.
+Do not judge the copy from three files. Build a file list with relative path, size, and last-modified time for every source folder, then compare it with the destination. For important data, generate checksums (for example `Get-FileHash` on Windows) and compare matching files. A complete copy has the same relative paths, counts, sizes, and checksums. Three sample files can only spot-check; they cannot prove the migration complete.
 
 ## Roll back and recopy
 
-Do not delete the source. Remove the partial destination folders, reconnect the drive directly to a rear USB port, and recopy one top-level folder at a time. Verify each folder before moving to the next. Keep the source intact until every folder passes the test.
+Do not delete the source. Do not delete the partial destination either: the target may contain the only copy of a file that was removed or changed on the source. Preserve both sides, create a new empty destination folder, reconnect the drive directly to a rear USB port, and recopy one top-level folder at a time. Verify each folder against the manifest before moving to the next. Keep the source and the old partial destination intact until the new copy passes.
 
-If the drive still drops files, stop and
-
-![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before repeating the copy.
+If the drive still drops files, stop and include the source manifest, destination manifest, drive model, and connection method in your request. [Ask for help](/#consult) before repeating the copy or deleting either side.
