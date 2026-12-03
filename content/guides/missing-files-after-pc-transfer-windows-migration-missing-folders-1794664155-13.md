@@ -1,7 +1,7 @@
 ---
 title: "Windows Migration Missing Folders: Diagnosing a Profile Folder That Didn't Arrive"
 description: "Desktop, Documents, or AppData folders missing after a Windows PC-to-PC migration? Follow these checks to confirm what was skipped and restore the expected profile folders."
-seo_title: "Windows Migration Missing Folders: Fix Desktop, Documents, AppData"
+seo_title: "Windows Migration Missing Folders: Diagnosing a Profile Folder That Didn't Arrive"
 seo_description: "Desktop, Documents, or AppData folders missing after a Windows PC-to-PC migration? Follow these checks to confirm what was skipped and restore the expected profile folders."
 keywords:
   - "windows migration missing folders"

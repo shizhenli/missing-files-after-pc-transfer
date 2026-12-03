@@ -1,7 +1,7 @@
 ---
 title: "Copy User Profile to New PC: When Desktop, Documents, and AppData Don't Appear"
 description: "Desktop, Documents, or AppData folders missing after copying your user profile to a new PC? Follow these checks to diagnose and restore the expected folders."
-seo_title: "Copy User Profile to New PC: Fix Missing Desktop, Documents, AppData"
+seo_title: "Copy User Profile to New PC: When Desktop, Documents, and AppData Don't Appear"
 seo_description: "Desktop, Documents, or AppData folders missing after copying your user profile to a new PC? Follow these checks to diagnose and restore the expected folders."
 keywords:
   - "copy user profile to new pc"

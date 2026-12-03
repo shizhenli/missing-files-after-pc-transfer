@@ -1,7 +1,7 @@
 ---
 title: "External Drive Copy Incomplete: When the Drive Shows Fewer Files Than the Source"
 description: "External drive shows fewer files than the source after a PC-to-PC transfer? Diagnose an incomplete copy with size comparisons, hidden-file checks, and a safe re-copy."
-seo_title: "External Drive Files Missing After Transfer: Fix an Incomplete Copy"
+seo_title: "External Drive Copy Incomplete: When the Drive Shows Fewer Files Than the Source"
 seo_description: "External drive shows fewer files than the source after a PC-to-PC transfer? Diagnose an incomplete copy with size comparisons, hidden-file checks, and a safe re-copy."
 keywords:
   - "external drive files missing after transfer"

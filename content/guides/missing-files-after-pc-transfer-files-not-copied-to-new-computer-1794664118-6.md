@@ -1,7 +1,7 @@
 ---
 title: "Files Not Copied to New Computer: Verifying the First Copy and Recovering Missing User Folders"
 description: "First copy finished but user folders are missing on the new PC? Check copy scope, profile paths, and hidden items, then verify and recover safely."
-seo_title: "Files Not Copied to New Computer: Fix Missing User Folders"
+seo_title: "Files Not Copied to New Computer: Verifying the First Copy and Recovering Missing User Folders"
 seo_description: "First copy finished but user folders are missing on the new PC? Check copy scope, profile paths, and hidden items, then verify and recover safely."
 keywords:
   - "files not copied to new computer"

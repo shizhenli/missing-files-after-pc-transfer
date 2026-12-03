@@ -1,7 +1,7 @@
 ---
 title: "External Drive Files Missing After Transfer: Fixing the Empty Destination"
 description: "Fix external drive files missing after transfer on Windows. Check copy scope, hidden files, and verify with a test folder before recovery."
-seo_title: "External Drive Files Missing After Transfer: Fix the Empty Destination"
+seo_title: "External Drive Files Missing After Transfer: Fixing the Empty Destination"
 seo_description: "Fix external drive files missing after transfer on Windows. Check copy scope, hidden files, and verify with a test folder before recovery."
 keywords:
   - "external drive files missing after transfer"

@@ -1,7 +1,7 @@
 ---
 title: "Files Missing After PC Transfer: Verifying the First Copy Completed"
 description: "First copy finished but user folders are absent on the new PC? Check copy logs, compare folder counts, and restore missing files after a PC transfer."
-seo_title: "Files Missing After PC Transfer: Verify the First Copy"
+seo_title: "Files Missing After PC Transfer: Verifying the First Copy Completed"
 seo_description: "First copy finished but user folders are absent on the new PC? Check copy logs, compare folder counts, and restore missing files after a PC transfer."
 keywords:
   - "files missing after pc transfer"

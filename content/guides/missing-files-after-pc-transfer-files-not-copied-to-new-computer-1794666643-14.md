@@ -1,7 +1,7 @@
 ---
 title: "Why Your First Copy Skips User Folders and How to Recover Them"
 description: "First copy finished but user folders are missing on the new PC? Check hidden items, copy logs, and folder redirection, then verify and recover safely."
-seo_title: "Files Not Copied to New Computer: Fix Missing User Folders"
+seo_title: "Why Your First Copy Skips User Folders and How to Recover Them"
 seo_description: "First copy finished but user folders are missing on the new PC? Check hidden items, copy logs, and folder redirection, then verify and recover safely."
 keywords:
   - "files not copied to new computer"

@@ -1,7 +1,7 @@
 ---
 title: "External Drive Files Missing After Transfer: Fixing an Incomplete Copy"
 description: "External drive shows fewer files than the source after a PC-to-PC transfer? Check copy method, hidden items, and free space, then verify with a hash comparison and recover safely."
-seo_title: "External Drive Files Missing After Transfer: Fix an Incomplete Copy"
+seo_title: "External Drive Files Missing After Transfer: Fixing an Incomplete Copy"
 seo_description: "External drive shows fewer files than the source after a PC-to-PC transfer? Check copy method, hidden items, and free space, then verify with a hash comparison and recover safely."
 keywords:
   - "external drive files missing after transfer"

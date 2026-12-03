@@ -1,7 +1,7 @@
 ---
 title: "Files Missing After PC Transfer: Verifying the First Copy Before You Retry"
 description: "First copy finished but user folders are empty on the new PC? Learn how to verify the copy, interpret what you find, and recover safely before retrying."
-seo_title: "Files Missing After PC Transfer: Verify the First Copy"
+seo_title: "Files Missing After PC Transfer: Verifying the First Copy Before You Retry"
 seo_description: "First copy finished but user folders are empty on the new PC? Learn how to verify the copy, interpret what you find, and recover safely before retrying."
 keywords:
   - "files missing after pc transfer"

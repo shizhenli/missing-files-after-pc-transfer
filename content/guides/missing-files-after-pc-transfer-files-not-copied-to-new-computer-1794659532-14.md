@@ -1,7 +1,7 @@
 ---
 title: "Files Not Copied to New Computer: Why User Folders Are Missing After the First Copy"
 description: "First copy finished but your user folders are missing on the new PC? Follow these checks to diagnose why files not copied to new computer and restore them."
-seo_title: "Files Not Copied to New Computer: Fix Missing User Folders"
+seo_title: "Files Not Copied to New Computer: Why User Folders Are Missing After the First Copy"
 seo_description: "First copy finished but your user folders are missing on the new PC? Follow these checks to diagnose why files not copied to new computer and restore them."
 keywords:
   - "files not copied to new computer"

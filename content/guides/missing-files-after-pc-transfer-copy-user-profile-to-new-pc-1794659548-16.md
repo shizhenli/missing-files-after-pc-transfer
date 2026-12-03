@@ -1,7 +1,7 @@
 ---
 title: "Copy User Profile to New PC: Fixing Missing Desktop, Documents, and AppData After Migration"
 description: "Missing user profile folders after copying to a new PC? Learn how to diagnose and fix missing Desktop, Documents, and AppData folders with a controlled check."
-seo_title: "Copy User Profile to New PC: Fix Missing Desktop, Documents, AppData"
+seo_title: "Copy User Profile to New PC: Fixing Missing Desktop, Documents, and AppData After Migration"
 seo_description: "Missing user profile folders after copying to a new PC? Learn how to diagnose and fix missing Desktop, Documents, and AppData folders with a controlled check."
 keywords:
   - "copy user profile to new pc"

@@ -1,7 +1,7 @@
 ---
 title: "Windows Migration Missing Folders: What to Check Before You Re-Copy"
 description: "Desktop, Documents, or AppData folders missing after a PC-to-PC migration? Follow these checks to diagnose the incomplete copy and restore your user profile folders."
-seo_title: "Windows Migration Missing Folders: Fix Desktop, Documents, AppData"
+seo_title: "Windows Migration Missing Folders: What to Check Before You Re-Copy"
 seo_description: "Desktop, Documents, or AppData folders missing after a PC-to-PC migration? Follow these checks to diagnose the incomplete copy and restore your user profile folders."
 keywords:
   - "windows migration missing folders"

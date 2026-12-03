@@ -1,7 +1,7 @@
 ---
 title: "External Drive Files Missing After Transfer: Verifying the Copy and Restoring Missing Files"
 description: "External drive files missing after transfer? Follow these steps to verify the copy, restore missing files, and complete your PC-to-PC migration safely."
-seo_title: "External Drive Files Missing After Transfer: Fix the Incomplete Copy"
+seo_title: "External Drive Files Missing After Transfer: Verifying the Copy and Restoring Missing Files"
 seo_description: "External drive files missing after transfer? Follow these steps to verify the copy, restore missing files, and complete your PC-to-PC migration safely."
 keywords:
   - "external drive files missing after transfer"

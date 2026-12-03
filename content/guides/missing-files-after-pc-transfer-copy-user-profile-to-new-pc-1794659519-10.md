@@ -1,7 +1,7 @@
 ---
 title: "Copy User Profile to New PC: Restoring Missing Desktop, Documents, and AppData Folders"
 description: "Fix missing user profile folders after PC migration. Learn to verify, restore Desktop, Documents, and AppData folders when the copy user profile to new PC step fails."
-seo_title: "Copy User Profile to New PC: Fix Missing Desktop, Documents, AppData"
+seo_title: "Copy User Profile to New PC: Restoring Missing Desktop, Documents, and AppData Folders"
 seo_description: "Fix missing user profile folders after PC migration. Learn to verify, restore Desktop, Documents, and AppData folders when the copy user profile to new PC step fails."
 keywords:
   - "copy user profile to new pc"

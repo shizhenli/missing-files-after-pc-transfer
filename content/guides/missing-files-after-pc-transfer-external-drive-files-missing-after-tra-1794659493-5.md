@@ -1,7 +1,7 @@
 ---
 title: "External Drive Files Missing After Transfer: Fixing the Incomplete Copy"
 description: "External drive files missing after transfer? Diagnose an incomplete copy during PC migration, verify with a checksum test, and recover missing files safely."
-seo_title: "External Drive Files Missing After Transfer: Fix the Incomplete Copy"
+seo_title: "External Drive Files Missing After Transfer: Fixing the Incomplete Copy"
 seo_description: "External drive files missing after transfer? Diagnose an incomplete copy during PC migration, verify with a checksum test, and recover missing files safely."
 keywords:
   - "external drive files missing after transfer"

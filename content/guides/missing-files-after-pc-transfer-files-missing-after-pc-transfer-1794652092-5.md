@@ -1,7 +1,7 @@
 ---
 title: "Files Missing After PC Transfer: Fixing an Incomplete First Copy"
 description: "First copy finished but user folders are missing on the new PC? Diagnose the incomplete transfer, verify with a file count, and recover safely."
-seo_title: "Files Missing After PC Transfer: Fix the Incomplete First Copy"
+seo_title: "Files Missing After PC Transfer: Fixing an Incomplete First Copy"
 seo_description: "First copy finished but user folders are missing on the new PC? Diagnose the incomplete transfer, verify with a file count, and recover safely."
 keywords:
   - "files missing after pc transfer"

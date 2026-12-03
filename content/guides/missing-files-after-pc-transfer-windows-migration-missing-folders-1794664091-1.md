@@ -1,7 +1,7 @@
 ---
 title: "Windows Migration Missing Folders: What to Check When User Profile Folders Don't Appear"
 description: "Stuck at the migration misses user profile folders step? Learn how to diagnose and restore missing Desktop, Documents, or AppData folders after a Windows PC-to-PC transfer."
-seo_title: "Windows Migration Missing Folders: Fix Missing User Profile Folders"
+seo_title: "Windows Migration Missing Folders: What to Check When User Profile Folders Don't Appear"
 seo_description: "Stuck at the migration misses user profile folders step? Learn how to diagnose and restore missing Desktop, Documents, or AppData folders after a Windows PC-to-PC transfer."
 keywords:
   - "windows migration missing folders"

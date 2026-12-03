@@ -1,7 +1,7 @@
 ---
 title: "External Drive Shows Fewer Files Than the Source: Completing an Interrupted Copy"
 description: "Your external drive shows fewer files than the source after a PC-to-PC transfer. Follow these checks to diagnose and complete the interrupted copy, with a rollback note."
-seo_title: "External Drive Files Missing After Transfer: Fix an Incomplete Copy"
+seo_title: "External Drive Shows Fewer Files Than the Source: Completing an Interrupted Copy"
 seo_description: "Your external drive shows fewer files than the source after a PC-to-PC transfer. Follow these checks to diagnose and complete the interrupted copy, with a rollback note."
 keywords:
   - "external drive files missing after transfer"

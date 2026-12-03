@@ -1,7 +1,7 @@
 ---
 title: "External Drive Copy Incomplete: Why File Counts Don't Match and How to Fix It"
 description: "External drive shows fewer files than the source after a PC-to-PC transfer? Diagnose an incomplete copy with file counts, hidden items, and a verification test."
-seo_title: "External Drive Files Missing After Transfer: Fix Incomplete Copy"
+seo_title: "External Drive Copy Incomplete: Why File Counts Don't Match and How to Fix It"
 seo_description: "External drive shows fewer files than the source after a PC-to-PC transfer? Diagnose an incomplete copy with file counts, hidden items, and a verification test."
 keywords:
   - "external drive files missing after transfer"

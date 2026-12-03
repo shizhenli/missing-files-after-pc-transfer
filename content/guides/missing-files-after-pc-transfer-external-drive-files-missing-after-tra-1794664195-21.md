@@ -1,7 +1,7 @@
 ---
 title: "External Drive Files Missing After Transfer: Fixing the Empty Destination Folder"
 description: "External drive files missing after transfer? Check the copy job, verify hidden files, and confirm the destination before you retry or restore."
-seo_title: "External Drive Files Missing After Transfer: Fix the Empty Destination"
+seo_title: "External Drive Files Missing After Transfer: Fixing the Empty Destination Folder"
 seo_description: "External drive files missing after transfer? Check the copy job, verify hidden files, and confirm the destination before you retry or restore."
 keywords:
   - "external drive files missing after transfer"

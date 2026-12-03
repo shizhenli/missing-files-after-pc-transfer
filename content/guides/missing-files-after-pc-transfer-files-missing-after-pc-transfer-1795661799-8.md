@@ -1,7 +1,7 @@
 ---
 title: "Why Your First PC-to-PC Copy Leaves User Folders Behind"
 description: "A practical fix for when the first PC-to-PC copy finishes but user folders are missing on the new PC. Check copy scope, verify folder contents, and recover safely."
-seo_title: "Files Missing After PC Transfer: Fix the Incomplete First Copy"
+seo_title: "Why Your First PC-to-PC Copy Leaves User Folders Behind"
 seo_description: "A practical fix for when the first PC-to-PC copy finishes but user folders are missing on the new PC. Check copy scope, verify folder contents, and recover safely."
 keywords:
   - "files missing after pc transfer"
