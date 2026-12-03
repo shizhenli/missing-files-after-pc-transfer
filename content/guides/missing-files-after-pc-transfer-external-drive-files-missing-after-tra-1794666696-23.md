@@ -33,8 +33,6 @@ If the copy was incomplete, recopy the user folders using a reliable method: sel
 
 ## Rollback and Recovery Note
 
-If you overwrote or deleted files during the transfer, stop using the drive immediately and attempt recovery with software like Recuva. For critical data, consult a professional. For personalized help,
+If you overwrote or deleted files during the transfer, stop using the drive immediately and attempt recovery with software like Recuva. For critical data, consult a professional. For personalized help, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

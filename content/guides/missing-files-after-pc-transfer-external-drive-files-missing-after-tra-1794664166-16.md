@@ -31,8 +31,6 @@ Create a small test folder in the source Documents with three files, copy it to 
 
 Do not delete the source until the copy is verified. Re-run the copy with a tool that reports errors, such as robocopy in a command prompt, and review its summary for skipped files. If files are still missing, treat the **external drive files missing after transfer** as a signal to stop and diagnose before overwriting anything. Keep the original source intact as your rollback point.
 
-If the counts still do not match after a clean retry,
+If the counts still do not match after a clean retry, [ask for help](/#consult) before making further changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making further changes.

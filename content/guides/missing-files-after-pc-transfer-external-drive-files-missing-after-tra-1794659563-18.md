@@ -33,8 +33,6 @@ Create a small test folder on the source with three files, copy it to the extern
 
 Do not delete anything from the source PC. Reconnect the drive, rerun the copy with `robocopy` using `/E /COPY:DAT /R:1 /W:1`, and log the output with `/LOG+:copy.log` so failures are recorded. Keep the source intact until the drive's file count matches.
 
-If the **external drive files missing after transfer** persist after these checks,
+If the **external drive files missing after transfer** persist after these checks, [ask for help](/#consult) before reformatting or overwriting the drive.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before reformatting or overwriting the drive.

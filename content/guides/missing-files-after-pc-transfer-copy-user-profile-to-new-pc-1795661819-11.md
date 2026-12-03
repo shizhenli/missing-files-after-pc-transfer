@@ -30,8 +30,6 @@ Open a new File Explorer window and navigate to C:\Users\<YourUsername>\Desktop.
 ## Rollback note
 If the copy fails or overwrites existing data, restore from a backup or use System Restore on the new PC to revert to a previous state. Always keep a backup of the original profile before retrying.
 
-For a guided diagnosis of why your **copy user profile to new pc** step missed folders,
+For a guided diagnosis of why your **copy user profile to new pc** step missed folders, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

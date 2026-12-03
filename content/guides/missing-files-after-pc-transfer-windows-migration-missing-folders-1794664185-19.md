@@ -31,8 +31,6 @@ Create a test file on the old PC's Desktop, then check whether it appears on the
 
 Before making changes, keep the old PC untouched. Manually copy the missing folders from C:\Users\<old-username> to the new profile using an external drive. If AppData is involved, copy it while logged into a different admin account to avoid file locks. Do not delete the old profile until you confirm everything opens correctly.
 
-If these steps don't restore the folders,
+If these steps don't restore the folders, [ask for help](/#consult) with your migration tool name and folder paths.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) with your migration tool name and folder paths.

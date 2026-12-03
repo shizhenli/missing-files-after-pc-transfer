@@ -29,8 +29,6 @@ Create a small test file on the old PC's Desktop, copy it manually to the new PC
 
 ## Rollback and recovery
 
-Keep the old PC unchanged until the new one is verified. If **files missing after pc transfer** persist after re-copying, stop overwriting and preserve the source drive as-is. For a guided diagnosis of your exact folder layout,
+Keep the old PC unchanged until the new one is verified. If **files missing after pc transfer** persist after re-copying, stop overwriting and preserve the source drive as-is. For a guided diagnosis of your exact folder layout, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

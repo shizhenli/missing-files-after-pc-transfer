@@ -31,8 +31,6 @@ Create a test file on the source PC's Desktop, then manually copy it to the new 
 
 If folders are still missing, don't overwrite anything. Use the original migration tool's rollback feature if available, or recopy the folders manually via USB or network. For AppData, copying while logged into the same user account can cause conflicts—log in as another admin or use safe mode.
 
-If you're unsure,
+If you're unsure, [ask for help](/#consult) before making changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making changes.

@@ -29,8 +29,6 @@ Create a small test folder on the old PC with three files, copy it to the new PC
 
 ## Rollback and recovery
 
-Do not delete anything on the old PC. Re-copy the missing folders using a tool that reports errors, or copy in smaller batches. If files are still not copied to new computer, stop and diagnose permissions before retrying. For guided recovery,
+Do not delete anything on the old PC. Re-copy the missing folders using a tool that reports errors, or copy in smaller batches. If files are still not copied to new computer, stop and diagnose permissions before retrying. For guided recovery, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

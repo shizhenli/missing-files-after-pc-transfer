@@ -27,8 +27,6 @@ Create a test file on the old PC's Desktop, then copy it manually to the new PC'
 ## Rollback and recovery note
 Before making changes, do not delete the old profile folder. If the migration created a duplicate profile, sign in with the old account or copy missing folders from `C:\Users\<oldname>` into the new profile. Keep a backup of AppData before merging, as overwriting can break applications.
 
-If these checks show the folders were never copied, this is a common case of **windows migration missing folders** and can be resolved by recopying the specific profile directories. For guided recovery,
+If these checks show the folders were never copied, this is a common case of **windows migration missing folders** and can be resolved by recopying the specific profile directories. For guided recovery, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

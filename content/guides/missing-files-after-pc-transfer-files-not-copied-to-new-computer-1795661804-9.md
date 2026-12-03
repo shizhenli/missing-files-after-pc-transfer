@@ -23,8 +23,6 @@ Create a small test folder on the old PC with one text file inside. Copy it to t
 
 ## Recovery note
 
-Do not delete the old PC's user folders until the new copy is verified. If the first copy merged folders, restore from the old PC by copying each subfolder individually into a fresh destination folder, then move it into place. If access was denied, take ownership of the source folder before retrying. For a guided diagnosis of your specific paths,
+Do not delete the old PC's user folders until the new copy is verified. If the first copy merged folders, restore from the old PC by copying each subfolder individually into a fresh destination folder, then move it into place. If access was denied, take ownership of the source folder before retrying. For a guided diagnosis of your specific paths, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

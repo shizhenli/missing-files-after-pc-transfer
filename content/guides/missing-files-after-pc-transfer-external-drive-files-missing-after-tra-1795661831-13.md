@@ -27,8 +27,6 @@ Create a small test folder in the source with three files, copy it to the extern
 ## Recover the missing copy
 Do not delete the source. Reconnect the drive to a stable USB port, recopy only the missing folders, and keep the original source until the counts match. If the drive shows errors during recopy, stop and image it before further writes. This is the safe rollback point for **external drive files missing after transfer**.
 
-If the counts still differ after a clean recopy,
+If the counts still differ after a clean recopy, [ask for help](/#consult) before making more changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making more changes.

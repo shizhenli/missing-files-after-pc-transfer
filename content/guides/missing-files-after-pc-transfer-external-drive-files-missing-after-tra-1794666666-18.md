@@ -35,8 +35,6 @@ Copy a small test folder, eject the drive properly, reconnect it, and confirm th
 
 Keep the source folders untouched until the drive matches them. If a re-copy creates duplicates, remove only the newly created duplicate folder, never the original.
 
-If the count still falls short,
+If the count still falls short, [ask for help](/#consult) before deleting anything.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before deleting anything.

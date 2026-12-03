@@ -31,8 +31,6 @@ Create a test file on the old PC's Desktop, then copy the profile again using a 
 
 Before making changes, back up the new PC's current profile folder. If the copy overwrote something important, restore from that backup. To avoid data loss, always keep the old PC unchanged until you confirm the new profile works.
 
-If these steps don't restore your folders,
+If these steps don't restore your folders, [ask for help](/#consult) for a guided diagnosis. For a reliable **copy user profile to new pc**, ensure hidden files are included and permissions are correct.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) for a guided diagnosis. For a reliable **copy user profile to new pc**, ensure hidden files are included and permissions are correct.

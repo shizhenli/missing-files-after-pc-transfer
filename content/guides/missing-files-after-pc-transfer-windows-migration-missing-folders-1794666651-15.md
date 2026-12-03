@@ -31,8 +31,6 @@ Create a test file on the old PC's Desktop and Documents. Copy both folders manu
 
 Before recopying, do not delete anything on the new PC. If the manual copy overwrites existing files, restore from the old PC or a backup. Keep the old profile intact until you verify all folders are present.
 
-If these checks do not restore the folders, the migration may have used a profile that excluded system folders. For a controlled diagnosis of **windows migration missing folders**,
+If these checks do not restore the folders, the migration may have used a profile that excluded system folders. For a controlled diagnosis of **windows migration missing folders**, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

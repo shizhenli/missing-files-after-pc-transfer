@@ -29,8 +29,6 @@ Create a small test file on the old PC inside Documents, then copy it manually t
 
 ## Rollback and recovery
 
-Do not delete the source until you verify the destination. If the first copy was incomplete, recopy the missing folders directly rather than rerunning the entire migration. If files were moved instead of copied, restore them from the old PC's Recycle Bin or a backup before proceeding. When these checks do not explain why **files not copied to new computer**,
+Do not delete the source until you verify the destination. If the first copy was incomplete, recopy the missing folders directly rather than rerunning the entire migration. If files were moved instead of copied, restore them from the old PC's Recycle Bin or a backup before proceeding. When these checks do not explain why **files not copied to new computer**, [ask for help](/#consult) with your folder paths and copy method.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) with your folder paths and copy method.

@@ -33,8 +33,6 @@ Create a small test file on the old PC's Desktop, copy the Desktop folder again 
 
 Do not delete anything on the old PC until the new profile is verified. Keep the old drive untouched as your recovery source.
 
-If these checks leave the folders missing,
+If these checks leave the folders missing, [ask for help](/#consult) before making further changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making further changes.

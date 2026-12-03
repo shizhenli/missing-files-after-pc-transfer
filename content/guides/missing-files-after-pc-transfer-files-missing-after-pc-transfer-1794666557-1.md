@@ -35,8 +35,6 @@ Create a test file on the old PC Desktop, copy it manually to the new PC Desktop
 
 Do not delete the old PC profile or the second folder on the new PC until the verification test passes. Keep the original drive untouched as your rollback source.
 
-If these checks do not explain the gap,
+If these checks do not explain the gap, [ask for help](/#consult) with your folder paths and we will review the copy scope.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) with your folder paths and we will review the copy scope.

@@ -31,8 +31,6 @@ Create a small test folder on the old PC with one known file, copy it to the sam
 
 Do not delete anything on the old PC. Reconnect the external drive to the old PC and re-copy the missing user folders, allowing the job to finish before unplugging. If folders remain absent, treat this as **external drive files missing after transfer** and inspect the drive for errors before retrying.
 
-If the destination still comes up empty after these checks,
+If the destination still comes up empty after these checks, [ask for help](/#consult) with the exact folder path and drive letter.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) with the exact folder path and drive letter.

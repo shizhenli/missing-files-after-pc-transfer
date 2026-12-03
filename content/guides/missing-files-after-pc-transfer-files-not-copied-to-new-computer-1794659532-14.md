@@ -29,8 +29,6 @@ Create a small test file on the old PC's Desktop, then copy it manually to C:\Us
 
 ## Rollback and recovery note
 
-Do not delete the source copy. If the destination is wrong, remove only the empty or partial folder you created on the new PC, then recopy to the correct path. If **files not copied to new computer** remains unresolved after these checks,
+Do not delete the source copy. If the destination is wrong, remove only the empty or partial folder you created on the new PC, then recopy to the correct path. If **files not copied to new computer** remains unresolved after these checks, [ask for help](/#consult) before making further changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making further changes.

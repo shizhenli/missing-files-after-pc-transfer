@@ -31,8 +31,6 @@ Create a small test file on the old PC inside Documents. Copy that single file t
 
 Do not delete anything on the new PC yet. Re-copy the missing folders from the old PC into a new folder such as C:\Users\<your-username>\Recovered, then move contents into place after confirming they are complete. If the old PC is no longer available, check any external drive or backup used during the transfer before making changes.
 
-If these checks show the **files not copied to new computer** and you need a controlled diagnosis,
+If these checks show the **files not copied to new computer** and you need a controlled diagnosis, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Create a small test folder on the source PC with a few files, copy it to the ext
 
 If the copy was incomplete, do not delete the source files. Use a reliable copy tool like Robocopy with /MIR to mirror the folders, ensuring hidden and system files are included. If files are still missing, check for **external drive files missing after transfer** by scanning the drive with recovery software like Recuva.
 
-For personalized help,
+For personalized help, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

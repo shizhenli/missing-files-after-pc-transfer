@@ -31,8 +31,6 @@ Create a test file on the old PC's Desktop (e.g., test.txt). Copy the entire use
 
 Before retrying, create a restore point on the new PC. If the copy fails again, roll back to that point to avoid a half-migrated profile. For a clean slate, you can also use Windows' built-in "**Copy user profile to new pc**" feature via Settings > Accounts > Sync your settings, but ensure you have a backup first.
 
-If these steps don't resolve the missing folders,
+If these steps don't resolve the missing folders, [ask for help](/#consult) for a guided diagnosis.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) for a guided diagnosis.

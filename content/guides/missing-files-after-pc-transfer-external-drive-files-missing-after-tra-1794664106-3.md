@@ -29,8 +29,6 @@ On the external drive, open Command Prompt and run: dir /a /s > listing.txt. Sea
 
 ## Rollback and recovery note
 
-Do not delete the source folders on the old PC. Re-run the copy with a tool that reports errors, or copy folders one at a time. If the **external drive files missing after transfer** persist, stop and preserve both drives before further writes. For a guided diagnosis,
+Do not delete the source folders on the old PC. Re-run the copy with a tool that reports errors, or copy folders one at a time. If the **external drive files missing after transfer** persist, stop and preserve both drives before further writes. For a guided diagnosis, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ Create a test file on the old PC's Desktop named test-migration.txt. Run the mig
 
 ## Rollback and Recovery
 
-If folders are still missing, do not overwrite the new profile. Instead, restore from a backup or use the old PC to manually copy the missing folders to an external drive, then paste them into the new profile. For personalized diagnosis,
+If folders are still missing, do not overwrite the new profile. Instead, restore from a backup or use the old PC to manually copy the missing folders to an external drive, then paste them into the new profile. For personalized diagnosis, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

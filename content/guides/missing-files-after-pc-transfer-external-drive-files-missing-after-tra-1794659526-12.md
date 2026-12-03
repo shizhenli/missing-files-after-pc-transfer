@@ -27,8 +27,6 @@ Compare a sample: pick three subfolders, check their file counts on both sides, 
 ## Rollback and recovery
 Do not delete the source until verification passes. If the copy is incomplete, recopy the affected folders to a new folder on the drive rather than overwriting, so you can compare. Keep the original source untouched as your rollback point.
 
-If the **external drive files missing after transfer** persist after a clean recopy,
+If the **external drive files missing after transfer** persist after a clean recopy, [ask for help](/#consult) before making further changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making further changes.

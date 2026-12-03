@@ -31,10 +31,8 @@ Create a small test file on the old PC inside Documents, copy it manually to the
 
 Do not delete anything on the old PC or overwrite the new profile until you have confirmed the source sizes. Keep the old drive untouched as your recovery copy, then re-run the copy into the correct user path. If the source sizes are zero, stop and investigate the original profile before repeating the transfer.
 
-If these checks leave you unsure which side is incomplete,
+If these checks leave you unsure which side is incomplete, [ask for help](/#consult) before making further changes to either PC.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making further changes to either PC.
 
 A controlled diagnosis of why **files missing after pc transfer** occurs prevents a second copy from repeating the same gap.

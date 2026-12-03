@@ -31,8 +31,6 @@ Create a test file on the old PC's Desktop, then manually copy it to the new PC'
 
 If folders are still missing, do not overwrite anything. Restore from your backup or use the migration tool's logs to identify skipped paths. Manually copy the missing folders from the old PC using an external drive, ensuring you include hidden items.
 
-If you need guided help,
+If you need guided help, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

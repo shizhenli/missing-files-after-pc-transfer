@@ -6,6 +6,7 @@ seo_description: "External drive shows fewer files than the source after a PC-to
 keywords:
   - "external drive files missing after transfer"
 date: 2026-11-28T22:08:58+08:00
+lastmod: 2026-11-29T21:23:13+08:00
 publishDate: 2026-11-28T22:08:58+08:00
 draft: false
 categories:

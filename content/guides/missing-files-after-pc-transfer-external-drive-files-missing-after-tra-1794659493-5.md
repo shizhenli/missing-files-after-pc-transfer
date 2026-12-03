@@ -31,8 +31,6 @@ Create a small test folder on the old PC with three files, copy it to the extern
 
 Do not delete the original files on the old PC until the new copy is verified. If the **external drive files missing after transfer**, recopy from the old PC rather than trying to rebuild from partial data. Keep the old PC unchanged until the new one is confirmed complete.
 
-If the counts still do not match,
+If the counts still do not match, [ask for help](/#consult) before making further changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making further changes.

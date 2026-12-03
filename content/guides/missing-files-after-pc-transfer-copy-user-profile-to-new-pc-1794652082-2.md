@@ -29,11 +29,9 @@ Create a test folder on the new PC, then copy one missing folder manually from t
 
 ## Rollback and Recovery
 
-Before retrying, do not overwrite the new profile. Instead, rename the incomplete profile folder to YourUsername_old, then create a fresh profile. Use a reliable method to **copy user profile to new pc** again, ensuring hidden items are included. If you are unsure,
+Before retrying, do not overwrite the new profile. Instead, rename the incomplete profile folder to YourUsername_old, then create a fresh profile. Use a reliable method to **copy user profile to new pc** again, ensuring hidden items are included. If you are unsure, [ask for help](/#consult) before making changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making changes.
 
 ## Final Verification
 

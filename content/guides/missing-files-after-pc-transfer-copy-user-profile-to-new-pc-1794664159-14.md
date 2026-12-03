@@ -31,8 +31,6 @@ Create a small test file on the old PC's Desktop, then copy the entire C:\Users\
 
 Do not delete the new profile until you confirm the old data is readable. If files were overwritten, restore them from the external drive copy or a backup before making further changes.
 
-When you are ready to **copy user profile to new pc** correctly, map the source profile to the matching destination folder and recheck hidden items. If the folders still do not appear,
+When you are ready to **copy user profile to new pc** correctly, map the source profile to the matching destination folder and recheck hidden items. If the folders still do not appear, [ask for help](/#consult) before repeating the transfer.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before repeating the transfer.

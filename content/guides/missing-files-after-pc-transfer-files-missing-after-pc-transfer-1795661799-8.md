@@ -29,8 +29,6 @@ On the old PC, open Command Prompt and run: dir C:\Users\<yourname>\Documents /s
 
 ## Rollback and Recovery
 
-Do not delete the old PC's user folders yet. Re-run the copy with the full profile path selected and verify each subfolder individually. If the tool keeps skipping folders, copy them manually through File Explorer. Keep the old drive unchanged until the new PC passes the file-count test. If folders still will not appear,
+Do not delete the old PC's user folders yet. Re-run the copy with the full profile path selected and verify each subfolder individually. If the tool keeps skipping folders, copy them manually through File Explorer. Keep the old drive unchanged until the new PC passes the file-count test. If folders still will not appear, [ask for help](/#consult) before making further changes. This resolves most cases of **files missing after pc transfer** caused by an incomplete first copy.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making further changes. This resolves most cases of **files missing after pc transfer** caused by an incomplete first copy.

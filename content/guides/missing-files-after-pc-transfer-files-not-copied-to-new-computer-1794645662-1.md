@@ -29,8 +29,6 @@ Create a small test file on the source PC inside Documents, named `transfer-test
 
 ## Rollback and recovery
 
-Do not delete the source copy. Re-run the transfer with a tool that preserves folder structure and reports errors, or copy the user folder directly into `C:\Users` on the new PC. If the source was already cleaned, stop writing to that drive and recover from backup first. For a controlled diagnosis,
+Do not delete the source copy. Re-run the transfer with a tool that preserves folder structure and reports errors, or copy the user folder directly into `C:\Users` on the new PC. If the source was already cleaned, stop writing to that drive and recover from backup first. For a controlled diagnosis, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Create a test file on the old PC's Desktop, then manually copy it to the new PC'
 
 Before making further changes, create a system restore point on the new PC. If you used a migration tool, re-run it with explicit folder selection and administrative privileges. For AppData, avoid manual copying while apps are running; use the tool's advanced options.
 
-If these steps don't resolve the missing folders,
+If these steps don't resolve the missing folders, [ask for help](/#consult) for a guided diagnosis.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) for a guided diagnosis.

@@ -31,8 +31,6 @@ The /L switch lists what would be copied without changing anything. If the list 
 
 Do not copy back over the old profile. Instead, copy the missing folders from the old PC to a new folder on the external drive, then move that folder to the new PC. Keep the original source untouched until you confirm every file opens. If the old PC is already wiped, stop using the external drive and ask for help before writing anything else to it.
 
-Once the verification list matches the destination, your transfer is complete. If it does not,
+Once the verification list matches the destination, your transfer is complete. If it does not, [ask for help](/#consult) before repeating the copy.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before repeating the copy.

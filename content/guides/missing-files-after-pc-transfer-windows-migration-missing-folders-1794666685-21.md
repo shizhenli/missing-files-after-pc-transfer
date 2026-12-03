@@ -30,8 +30,6 @@ Create a test file on the old PC Desktop, then run the same migration step again
 ## Rollback and recovery
 Do not delete the old profile or source drive until verification passes. If folders are still missing, copy them manually from the old profile to the matching new profile path, then confirm each folder opens.
 
-If the profile path or copy scope remains unclear,
+If the profile path or copy scope remains unclear, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ Create a small test folder on the source with a few files, copy it to the extern
 
 Do not delete the source folders until the external copy matches in count and size. If a partial file exists on the drive, delete only that incomplete item and recopy the affected folder. Keep the source intact as your rollback point.
 
-If the counts still differ after a clean retry,
+If the counts still differ after a clean retry, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Pick one missing folder, such as Documents. Compare its file count and size on t
 
 ## Recovery note
 
-Do not format or write new data to the external drive until you finish checking. If files are still absent, recopy from the original PC while it is still available. If the source is gone, stop using the drive and seek recovery advice before making changes. For a guided diagnosis of your **external drive files missing after transfer**,
+Do not format or write new data to the external drive until you finish checking. If files are still absent, recopy from the original PC while it is still available. If the source is gone, stop using the drive and seek recovery advice before making changes. For a guided diagnosis of your **external drive files missing after transfer**, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

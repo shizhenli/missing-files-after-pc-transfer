@@ -29,8 +29,6 @@ Create a small test folder on the external drive with three files. Copy it to th
 
 ## Rollback and Recovery
 
-Do not delete the external drive copy. Re-copy the missing user folders from the old PC using a direct USB connection, and choose "Replace the files in the destination" only after confirming the source is complete. If the old PC is unavailable, use Windows File History or a backup image to restore the folders. For a controlled diagnosis of your **external drive files missing after transfer**,
+Do not delete the external drive copy. Re-copy the missing user folders from the old PC using a direct USB connection, and choose "Replace the files in the destination" only after confirming the source is complete. If the old PC is unavailable, use Windows File History or a backup image to restore the folders. For a controlled diagnosis of your **external drive files missing after transfer**, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

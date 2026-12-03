@@ -29,8 +29,6 @@ Create a small test file on the old PC inside Documents, then copy that folder a
 
 ## Rollback and recovery note
 
-Do not delete anything from the old PC until the new copy is verified. If the first copy overwrote or merged folders, restore from a backup or File History before retrying. For help confirming your specific folder layout,
+Do not delete anything from the old PC until the new copy is verified. If the first copy overwrote or merged folders, restore from a backup or File History before retrying. For help confirming your specific folder layout, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

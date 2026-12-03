@@ -33,8 +33,6 @@ On the old PC, right-click the Documents folder, choose Properties, and note the
 
 Do not delete the old PC's user folders yet. Keep the source intact until the new copy verifies. If the destination is incomplete, clear only the empty destination folders and recopy with hidden items shown and long paths enabled. If the source itself looks altered, stop and preserve it before any further writes.
 
-If these checks leave you unsure whether the source or destination is at fault,
+If these checks leave you unsure whether the source or destination is at fault, [ask for help](/#consult) before running another copy, so you do not overwrite recoverable data. This controlled diagnosis is the fastest route to resolving **files missing after pc transfer** without risking the originals.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before running another copy, so you do not overwrite recoverable data. This controlled diagnosis is the fastest route to resolving **files missing after pc transfer** without risking the originals.

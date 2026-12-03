@@ -27,8 +27,6 @@ Create a small test folder in the source with three files, copy it to the extern
 ## Recovery and rollback note
 Do not delete the source folders until the copy is verified. Re-run the copy with a tool that logs errors, and keep the original drive untouched as your rollback point. If the source itself is now incomplete, stop writing to both drives and seek recovery advice before proceeding.
 
-If these checks leave you unsure,
+If these checks leave you unsure, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

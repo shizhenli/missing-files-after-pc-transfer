@@ -29,8 +29,6 @@ Create a small test file on the old PC inside Documents. Copy that single file t
 
 Do not delete the source. Re-run the copy using a method that includes subfolders, such as dragging the folder itself rather than its contents, or using robocopy with the /E switch. After the retry, recheck the item counts. If files are still not copied to new computer destinations, stop and inspect permissions on the destination profile before repeating the job.
 
-If the counts still do not match,
+If the counts still do not match, [ask for help](/#consult) before making further changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making further changes.

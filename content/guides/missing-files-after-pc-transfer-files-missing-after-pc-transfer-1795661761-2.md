@@ -29,8 +29,6 @@ Create a small test file on the old PC's Desktop, then copy just that file to th
 
 ## Rollback and recovery note
 
-Do not delete the old PC's user folders until you confirm the new PC has the files. If the copy is incomplete, recopy the specific missing folders using a tool that preserves permissions, or restore from a backup taken before the migration. For persistent cases where **files missing after pc transfer** remain unresolved,
+Do not delete the old PC's user folders until you confirm the new PC has the files. If the copy is incomplete, recopy the specific missing folders using a tool that preserves permissions, or restore from a backup taken before the migration. For persistent cases where **files missing after pc transfer** remain unresolved, [ask for help](/#consult) before making further changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making further changes.

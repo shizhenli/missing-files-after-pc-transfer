@@ -29,8 +29,6 @@ Create a small test file on the source PC inside Documents, wait for it to appea
 
 ## Recovery Note
 
-Do not delete the source PC's user folders until verification passes. If the first copy was incomplete, re-copy the missing folders directly rather than rerunning the whole migration. For persistent path or permission errors causing **files missing after pc transfer**,
+Do not delete the source PC's user folders until verification passes. If the first copy was incomplete, re-copy the missing folders directly rather than rerunning the whole migration. For persistent path or permission errors causing **files missing after pc transfer**, [ask for help](/#consult) before making further changes.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before making further changes.

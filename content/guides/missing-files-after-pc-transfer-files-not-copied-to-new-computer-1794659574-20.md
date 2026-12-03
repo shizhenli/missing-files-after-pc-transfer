@@ -29,8 +29,6 @@ Create a test file named transfer-check.txt in the old PC's Documents folder, co
 
 ## Rollback and recovery
 
-Do not delete the old PC's data. If the destination profile is wrong, copy the missing folders into the correct C:\Users profile, then sign out and back in to confirm they appear. If the source folders were hidden, recopy with hidden items enabled. For a guided diagnosis,
+Do not delete the old PC's data. If the destination profile is wrong, copy the missing folders into the correct C:\Users profile, then sign out and back in to confirm they appear. If the source folders were hidden, recopy with hidden items enabled. For a guided diagnosis, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

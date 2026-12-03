@@ -29,8 +29,6 @@ Create a small test file on the old PC's Desktop, then copy that single file man
 
 ## Recovery note
 
-Keep the old drive unchanged until recovery is complete. Copy Desktop, Documents, and AppData from the source profile into the matching destination folders, then sign out and back in. If AppData will not copy due to locks, copy it from an offline source or a backup. For a guided diagnosis,
+Keep the old drive unchanged until recovery is complete. Copy Desktop, Documents, and AppData from the source profile into the matching destination folders, then sign out and back in. If AppData will not copy due to locks, copy it from an offline source or a backup. For a guided diagnosis, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

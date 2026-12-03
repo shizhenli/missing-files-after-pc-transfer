@@ -29,8 +29,6 @@ Create a small test folder on the source Desktop with one text file, copy it man
 
 ## Rollback and Recovery
 
-Before retrying, rename the incomplete destination user folder (for example, YourName_old) so nothing is overwritten. Then copy again with a tool that preserves hidden files, and keep the renamed folder until you confirm everything is present. If the source data is unclear,
+Before retrying, rename the incomplete destination user folder (for example, YourName_old) so nothing is overwritten. Then copy again with a tool that preserves hidden files, and keep the renamed folder until you confirm everything is present. If the source data is unclear, [ask for help](/#consult) before deleting anything.
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult) before deleting anything.

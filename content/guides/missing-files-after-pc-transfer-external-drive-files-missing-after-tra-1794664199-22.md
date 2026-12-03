@@ -29,8 +29,6 @@ Create a small test folder on the source with a few files, copy it to the extern
 
 Re-run the copy for only the missing folders using a tool that reports errors, such as robocopy with logging. Do not delete anything from the source until the external drive count matches. If files still will not copy, note the exact error and stop—this is your rollback point. Keep the source untouched as your recovery copy.
 
-For a controlled diagnosis of why the **external drive files missing after transfer**,
+For a controlled diagnosis of why the **external drive files missing after transfer**, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

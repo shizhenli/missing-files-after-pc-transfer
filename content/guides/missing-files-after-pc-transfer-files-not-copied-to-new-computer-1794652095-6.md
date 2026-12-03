@@ -29,8 +29,6 @@ Create a test file named verify.txt in Documents on the old PC, copy it using th
 
 ## Rollback and recovery
 
-Do not delete the old PC's profile until the verification test passes. If files were overwritten during a merge, restore from File History or a backup before retrying. For a controlled diagnosis of why your **files not copied to new computer**,
+Do not delete the old PC's profile until the verification test passes. If files were overwritten during a merge, restore from File History or a backup before retrying. For a controlled diagnosis of why your **files not copied to new computer**, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Create a small test file on the original PC's Desktop, copy it to the external d
 
 Do not overwrite or delete anything on the external drive. Reconnect it to the original PC and use a file copy tool that preserves hidden and system files, such as Robocopy with /E /COPYALL. If the original folders are still intact, recopy them. If the external drive shows **external drive files missing after transfer**, stop using it and seek professional recovery before further writes.
 
-For a controlled diagnosis of your specific case,
+For a controlled diagnosis of your specific case, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).

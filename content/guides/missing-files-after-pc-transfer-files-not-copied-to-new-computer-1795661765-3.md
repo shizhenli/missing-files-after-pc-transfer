@@ -29,8 +29,6 @@ Create a test file on the old PC inside Documents, copy it manually to the same 
 
 ## Rollback and recovery
 
-Do not delete anything on the old PC until the new copy is verified. If files were overwritten, restore them from File History or a previous backup before retrying. For a structured diagnosis of why **files not copied to new computer**,
+Do not delete anything on the old PC until the new copy is verified. If files were overwritten, restore them from File History or a previous backup before retrying. For a structured diagnosis of why **files not copied to new computer**, [ask for help](/#consult).
 
 ![A file comparison list on a laptop during a Windows migration](/images/service-detail-960.webp "Windows file migration comparison")
-
-[Ask for help](/#consult).
