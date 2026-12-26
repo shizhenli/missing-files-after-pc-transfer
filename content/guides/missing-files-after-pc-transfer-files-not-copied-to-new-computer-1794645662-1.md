@@ -1,13 +1,13 @@
 ---
 title: "Files Not Copied to New Computer: Why User Folders Stay Empty"
 description: "Diagnose why user folders stay empty after a PC transfer, confirm what actually copied, and repair the profile copy without overwriting good data."
-seo_title: "Files Not Copied to New Computer: Empty User Folders After Transfer"
+seo_title: "Files Not Copied to New Computer: Fix Empty User Folders"
 seo_description: "Diagnose why user folders stay empty after a PC transfer, confirm what actually copied, and repair the profile copy without overwriting good data."
 keywords:
   - "files not copied to new computer"
 date: "2026-11-14T19:18:45+08:00"
 publishDate: "2026-11-14T19:18:45+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "File Migration"

@@ -1,13 +1,13 @@
 ---
 title: "Windows Migration Missing Folders: Restore Desktop, Documents, AppData"
 description: "Diagnose and repair Windows migration missing folders by checking profile paths, OneDrive redirection, and copy logs, then verify and roll back safely."
-seo_title: "Windows migration missing folders: fix Desktop, Documents, AppData"
+seo_title: "Windows Migration Missing Folders: Recover User Data"
 seo_description: "Diagnose and repair Windows migration missing folders by checking profile paths, OneDrive redirection, and copy logs, then verify and roll back safely."
 keywords:
   - "windows migration missing folders"
 date: "2026-11-14T19:18:45+08:00"
 publishDate: "2026-11-14T19:18:45+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "File Migration"
